@@ -1,5 +1,5 @@
 "use client";
 
 export function Divider() {
-  return <span className="h-4 w-px bg-slate-300" />;
+  return <span className="h-4 w-px bg-slate-700" />;
 }
